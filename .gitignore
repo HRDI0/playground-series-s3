@@ -1,0 +1,3 @@
+# ignore these folders anywhere in the repo
+**/AutogluonModels/**
+**/assignment1/**
